@@ -40,7 +40,7 @@ https://github.com/msa-ez/example-food-delivery
    -> 결과 확인 부하 테스트 중 HTTP 응답 (200->500 변경 CB작동 확인)
    -> 요청이 줄어들경우 다시 500 -> 200 -> 500 반복
 
-- CB 테스트 후 seige Availability 확인 후 이를 개선하기 위한 추가설정
+- CB 테스트 후 siege Availability 확인 후 이를 개선하기 위한 추가설정
  . Retry 설정 (istio)  or 동적 Scale-out (reoplica 자동추가, HPA)
  . 추가 설정 후 동일 부하 Availability 개선 확인
 
@@ -48,13 +48,13 @@ https://github.com/msa-ez/example-food-delivery
  . replica HPA설정 : point deploy 시 cpu 사용량 설정
   -> --cpu-percent=15
  . get deploy watch를 통해 부하시간동안 스케일 아웃 확인
- . seige availity 개선 확인
+ . siege availity 개선 확인
 
 * **무정지 재배포**
- . autoscaler 및 CB설정 우선 제거 후 seige로 배포전 워크로드 모니터링
+ . autoscaler 및 CB설정 우선 제거 후 siege로 배포전 워크로드 모니터링
  . 부하 중 새버전 배포 진행 (kubectl set image~)
- . seige availity 100% 미만 확인 (70%정도) 
+ . siege availity 100% 미만 확인 (70%정도) 
    ->k8s 급히 올려진 서비스를 ready로 인식하여 요청 실패건 때문
  . deployment.yaml의 rediness probe 설정하여 서비스 ready상태에서만 요청
- . 설정 후 서비스 요청(seige) 중 배포 진행
- . seige availity 100% 확인
+ . 설정 후 서비스 요청(siege) 중 배포 진행
+ . siege availity 100% 확인
