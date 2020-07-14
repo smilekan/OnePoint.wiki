@@ -18,7 +18,6 @@ https://github.com/msa-ez/example-food-delivery
 
 **[추가 구현 요건 정리]**
 
-- 시나리오 추가요건
  . 동기식 호출 Fallback
   : deal - point 적립 
   1. 적립 거래 후 포인트 적립 실패 (point 서비스 down)
