@@ -1,4 +1,5 @@
-Welcome to the OnePoint wiki!
+샘플파일 링크
+https://github.com/msa-ez/example-food-delivery
 
 질문정리
 - 동기식 호출 fallback
